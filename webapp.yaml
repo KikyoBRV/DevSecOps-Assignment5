@@ -41,7 +41,7 @@ kind: Service
 metadata:
   name: webapp-service
 spec:
-  type: LoadBalancer
+  type: LoadBalancer # I change this for connecting to Azure Kubernetes Service instead of minikube
   selector:
     app: webapp
   ports:
